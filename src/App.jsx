@@ -422,12 +422,14 @@ const projects = [
     containImage: true,
   },
   {
-    name: "Landing page comercial",
-    type: "Página de conversão / Projeto demonstrativo",
-    desc: "Página objetiva para apresentar uma solução, destacar benefícios e direcionar o visitante ao contato.",
-    stack: ["React", "Vite", "CSS"],
+    name: "Clínica de Estética Dra. Clara Mendes",
+    type: "Estética e bem-estar / Projeto publicado",
+    desc: "Site profissional para apresentar a clínica, os procedimentos estéticos, valores e informações para agendar uma avaliação.",
+    stack: ["Estética", "Procedimentos", "Agendamento"],
     code: "03",
-    status: "CONCEITO DEMONSTRATIVO",
+    status: "SITE NO AR",
+    url: "https://clara-mendes-estetica-beleza.netlify.app/",
+    image: "/images/clara-mendes-estetica-cover.png",
   },
 ];
 
@@ -442,7 +444,7 @@ function Projects() {
             <span className="gradient-text">conhecer meu trabalho.</span>
           </>
         }
-        description="Veja projetos próprios e demonstrações. Os conceitos estão identificados com transparência e não representam trabalhos de clientes."
+        description="Conheça projetos publicados e conceitos demonstrativos. Cada cartão informa seu status e permite visitar os sites que já estão no ar."
       />
       <div className="projects-grid">
         {projects.map((p) => (
