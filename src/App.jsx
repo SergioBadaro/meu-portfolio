@@ -411,12 +411,15 @@ const projects = [
     image: "/images/zeta-tech-cover.jpe",
   },
   {
-    name: "Site para restaurante",
-    type: "Comércio / Projeto demonstrativo",
-    desc: "Conceito de experiência digital para cardápio e pedidos enviados pelo cliente diretamente ao WhatsApp do negócio.",
-    stack: ["Catálogo", "WhatsApp", "UX/UI"],
+    name: "Ateliê Doce Afeto",
+    type: "Confeitaria / Projeto publicado",
+    desc: "Site criado para a confeitaria Ateliê Doce Afeto, com identidade visual delicada para apresentar a marca e seus produtos.",
+    stack: ["Confeitaria", "Vitrine digital", "Design responsivo"],
     code: "02",
-    status: "CONCEITO DEMONSTRATIVO",
+    status: "SITE NO AR",
+    url: "https://atelie-doce-afeto.netlify.app/",
+    image: "/images/atelie-doce-afeto-cover.png",
+    containImage: true,
   },
   {
     name: "Landing page comercial",
@@ -445,11 +448,11 @@ function Projects() {
         {projects.map((p) => (
           <article className="project-card" key={p.code}>
             <div
-              className={`project-preview preview-${p.code}${p.image ? " has-cover" : ""}`}
+              className={`project-preview preview-${p.code}${p.image ? " has-cover" : ""}${p.containImage ? " cover-contain" : ""}`}
             >
               {p.image ? (
                 <img
-                  className="project-cover"
+                  className={`project-cover${p.containImage ? " image-contain" : ""}`}
                   src={p.image}
                   alt={`Capa do projeto ${p.name}`}
                   loading="lazy"
@@ -505,8 +508,8 @@ function Projects() {
         ))}
       </div>
       <p className="project-note">
-        <Sparkles size={15} /> Os projetos demonstrativos serão substituídos por
-        imagens, links e estudos de caso conforme forem concluídos.
+        <Sparkles size={15} /> Projetos próprios publicados e conceitos
+        demonstrativos, identificados com transparência.
       </p>
     </section>
   );

@@ -690,6 +690,10 @@
   background: #05060a;
 }
 
+.project-preview.cover-contain {
+  background: #fff;
+}
+
 .project-cover {
   display: block;
   width: 100%;
@@ -697,6 +701,10 @@
   object-fit: cover;
   object-position: center;
   transition: transform 0.35s ease;
+}
+
+.project-cover.image-contain {
+  object-fit: contain;
 }
 
 .project-preview.has-cover:hover .project-cover {
