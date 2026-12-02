@@ -401,7 +401,7 @@ function Process() {
 
 const projects = [
   {
-    name: "Zeta Tech",
+    name: "Zeta Tech - Soluções em tecnologia",
     type: "Plataforma web / Projeto próprio",
     desc: "Plataforma web para registro e gestão de chamados, com recursos para organizar solicitações de atendimento.",
     stack: ["HTML", "CSS", "JavaScript", "Node.js", "MySQL"],
@@ -581,7 +581,9 @@ function Skills() {
           <div className="skills-list">
             {projectStack.map((technology, index) => (
               <span
-                className={index < 5 ? "skill-chip skill-chip-primary" : "skill-chip"}
+                className={
+                  index < 5 ? "skill-chip skill-chip-primary" : "skill-chip"
+                }
                 key={technology}
               >
                 {technology}
@@ -619,9 +621,9 @@ function Skills() {
         </div>
       </div>
       <p className="technology-disclaimer">
-        A stack e os serviços externos são definidos no escopo de cada projeto. Lojas
-        virtuais de pequeno porte podem enviar os pedidos pelo WhatsApp; não incluem
-        checkout nem validação de pagamento no site.
+        A stack e os serviços externos são definidos no escopo de cada projeto.
+        Lojas virtuais de pequeno porte podem enviar os pedidos pelo WhatsApp;
+        não incluem checkout nem validação de pagamento no site.
       </p>
     </section>
   );
@@ -741,7 +743,8 @@ function Contact() {
                 <option>Landing page</option>
                 <option>Site para pequenas empresas</option>
                 <option>
-                  Loja virtual de pequeno porte (pedidos pelo WhatsApp, sem pagamento online)
+                  Loja virtual de pequeno porte (pedidos pelo WhatsApp, sem
+                  pagamento online)
                 </option>
               </select>
             </label>
