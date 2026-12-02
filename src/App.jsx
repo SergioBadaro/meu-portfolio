@@ -442,6 +442,29 @@ const projects = [
     image: "/images/brasa-fogo-cover.png",
     containImage: true,
   },
+  {
+    name: "Vortex Growth Studio",
+    type: "Agência de marketing digital / Projeto publicado",
+    desc: "Site de agência focado em presença digital e conversão, apresentando criação de sites, SEO local, tráfego pago, analytics e integração com WhatsApp.",
+    stack: ["Marketing digital", "SEO e tráfego", "WhatsApp e analytics"],
+    code: "05",
+    status: "SITE NO AR",
+    url: "https://vortex-growth-studio.netlify.app/",
+    image: "/images/vortex-growth-studio-cover.png",
+    containImage: true,
+    darkCover: true,
+  },
+  {
+    name: "Atelier Flor & Pétala",
+    type: "Floricultura / Projeto publicado",
+    desc: "Site de ateliê floral com buquês e arranjos feitos à mão, catálogo de flores e presentes, além de encomendas personalizadas pelo WhatsApp.",
+    stack: ["Ateliê floral", "Catálogo de produtos", "Encomendas via WhatsApp"],
+    code: "06",
+    status: "SITE NO AR",
+    url: "https://atelier-flor-e-petala.netlify.app/",
+    image: "/images/atelier-flor-e-petala-cover.png",
+    containImage: true,
+  },
 ];
 
 function Projects() {
@@ -461,7 +484,7 @@ function Projects() {
         {projects.map((p) => (
           <article className="project-card" key={p.code}>
             <div
-              className={`project-preview preview-${p.code}${p.image ? " has-cover" : ""}${p.containImage ? " cover-contain" : ""}`}
+              className={`project-preview preview-${p.code}${p.image ? " has-cover" : ""}${p.containImage ? " cover-contain" : ""}${p.darkCover ? " cover-dark" : ""}`}
             >
               {p.image ? (
                 <img

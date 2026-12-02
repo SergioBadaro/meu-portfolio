@@ -694,6 +694,10 @@
   background: #fff;
 }
 
+.project-preview.cover-dark {
+  background: #03060a;
+}
+
 .project-cover {
   display: block;
   width: 100%;
