@@ -11,7 +11,8 @@ Portfólio profissional para apresentar serviços de desenvolvimento web, projet
 - Perguntas frequentes expansíveis.
 - Formulário que monta uma mensagem personalizada e abre o WhatsApp para revisão e envio.
 - Atalho fixo para contato pelo WhatsApp.
-- Metadados básicos para mecanismos de busca e compartilhamento em redes sociais.
+- Metadados SEO, dados estruturados, sitemap e instruções para mecanismos de busca.
+- Cartão visual Open Graph/Twitter e favicon próprios para melhorar o compartilhamento.
 
 ### Pedidos de lojas virtuais
 
@@ -79,6 +80,11 @@ sergio-portfolio/
 │   ├── enhancements.css   # Estilos responsivos e componentes adicionais
 │   ├── index.css          # Estilos base e identidade visual
 │   └── main.jsx           # Inicialização do React
+├── public/
+│   ├── favicon.svg        # Ícone do site
+│   ├── robots.txt         # Regras de rastreamento e endereço do sitemap
+│   ├── sitemap.xml        # URL pública para indexação
+│   └── social-share.png   # Capa Open Graph/Twitter (1200 × 630)
 └── dist/                  # Arquivos gerados pelo build (criada pelo Vite)
 ```
 
@@ -90,7 +96,7 @@ sergio-portfolio/
 4. **Serviços:** revise a lista `services` para refletir o que você oferece e consegue entregar.
 5. **Tecnologias e integrações:** revise `projectStack` e `projectIntegrations` em `src/App.jsx` para apresentar somente ferramentas e serviços que você está preparado para utilizar. Integrações específicas devem ser acordadas para cada projeto.
 6. **Conteúdo e contatos:** revise apresentação, perguntas frequentes, textos de contato e informações pessoais.
-7. **Compartilhamento:** atualize título e descrição em `index.html`. Para cartões de compartilhamento com imagem, adicione uma imagem pública e configure `og:image` com sua URL absoluta.
+7. **SEO e compartilhamento:** mantenha o domínio público atualizado em `index.html`, `public/robots.txt` e `public/sitemap.xml`. A imagem Open Graph/Twitter fica em `public/social-share.png` e deve estar disponível por uma URL pública HTTPS absoluta. Atualize o título, a descrição, os perfis sociais e os dados estruturados quando suas informações mudarem.
 
 ## Publicação
 
