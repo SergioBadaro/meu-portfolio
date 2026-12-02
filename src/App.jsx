@@ -431,6 +431,17 @@ const projects = [
     url: "https://clara-mendes-estetica-beleza.netlify.app/",
     image: "/images/clara-mendes-estetica-cover.png",
   },
+  {
+    name: "Brasa & Fogo Burger",
+    type: "Hamburgueria artesanal / Projeto publicado",
+    desc: "Site de hamburgueria com cardápio interativo, categorias de produtos, combos e sacola para montar pedidos e enviar pelo WhatsApp.",
+    stack: ["Cardápio interativo", "Combos", "Pedidos via WhatsApp"],
+    code: "04",
+    status: "SITE NO AR",
+    url: "https://brasa-fogo-artesanal.netlify.app/",
+    image: "/images/brasa-fogo-cover.png",
+    containImage: true,
+  },
 ];
 
 function Projects() {
