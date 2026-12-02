@@ -403,10 +403,12 @@ const projects = [
   {
     name: "Zeta Tech",
     type: "Plataforma web / Projeto próprio",
-    desc: "Projeto de plataforma com páginas de apresentação, autenticação e estrutura para atendimento e gestão de solicitações.",
+    desc: "Plataforma web para registro e gestão de chamados, com recursos para organizar solicitações de atendimento.",
     stack: ["HTML", "CSS", "JavaScript", "Node.js", "MySQL"],
     code: "01",
-    status: "PROJETO EM EVOLUÇÃO",
+    status: "SITE NO AR",
+    url: "https://zetatechsolutions.netlify.app/",
+    image: "/images/zeta-tech-cover.jpe",
   },
   {
     name: "Site para restaurante",
@@ -442,23 +444,38 @@ function Projects() {
       <div className="projects-grid">
         {projects.map((p) => (
           <article className="project-card" key={p.code}>
-            <div className={"project-preview preview-" + p.code}>
-              <div className="preview-bar">
-                <span />
-                <span />
-                <span />
-                <small>{p.name.toLowerCase().replaceAll(" ", "-")}.dev</small>
-              </div>
-              <div className="preview-content">
-                <span className="preview-kicker">
-                  DIGITAL EXPERIENCE / {p.code}
-                </span>
-                <strong>{p.name}</strong>
-                <i />
-                <i />
-                <i />
-              </div>
-              <span className="preview-index">{p.code}</span>
+            <div
+              className={`project-preview preview-${p.code}${p.image ? " has-cover" : ""}`}
+            >
+              {p.image ? (
+                <img
+                  className="project-cover"
+                  src={p.image}
+                  alt={`Capa do projeto ${p.name}`}
+                  loading="lazy"
+                />
+              ) : (
+                <>
+                  <div className="preview-bar">
+                    <span />
+                    <span />
+                    <span />
+                    <small>
+                      {p.name.toLowerCase().replaceAll(" ", "-")}.dev
+                    </small>
+                  </div>
+                  <div className="preview-content">
+                    <span className="preview-kicker">
+                      DIGITAL EXPERIENCE / {p.code}
+                    </span>
+                    <strong>{p.name}</strong>
+                    <i />
+                    <i />
+                    <i />
+                  </div>
+                  <span className="preview-index">{p.code}</span>
+                </>
+              )}
             </div>
             <div className="project-info">
               <div className="project-meta">
@@ -472,6 +489,17 @@ function Projects() {
                   <span key={s}>{s}</span>
                 ))}
               </div>
+              {p.url && (
+                <a
+                  className="project-link"
+                  href={p.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Visitar o projeto ${p.name} (abre em nova aba)`}
+                >
+                  Visitar projeto <ArrowUpRight size={16} />
+                </a>
+              )}
             </div>
           </article>
         ))}
