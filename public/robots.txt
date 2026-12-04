@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sergio-badaro-portifolio.netlify.app/sitemap.xml
+Sitemap: https://meu-portfolio-beta-olive.vercel.app/sitemap.xml
