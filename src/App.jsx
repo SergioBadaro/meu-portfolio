@@ -117,11 +117,10 @@ function Hero() {
           </span>
         </div>
         <div className="hero-stack">
-          <span>TECNOLOGIAS</span>
-          <b>HTML</b>
-          <b>CSS</b>
-          <b>JavaScript</b>
-          <b>React</b>
+          <span>PENSADO PARA O SEU NEGÓCIO</span>
+          <b>Design estratégico</b>
+          <b>Experiência intuitiva</b>
+          <b>Foco em conversão</b>
         </div>
       </div>
       <div
@@ -561,6 +560,15 @@ const projectStack = [
   "Vite",
   "Git",
   "GitHub",
+  "React DOM",
+  "Lucide React",
+  "Node.js",
+  "npm",
+  "GitHub REST API",
+  "Open-Meteo API",
+  "CoinGecko API",
+  "AwesomeAPI",
+  "Google Fonts",
 ];
 
 const projectIntegrations = [
