@@ -408,7 +408,7 @@ const projects = [
     stack: ["HTML", "CSS", "JavaScript", "Node.js", "MySQL"],
     code: "01",
     status: "SITE NO AR",
-    url: "https://zetatechsolutions.netlify.app/",
+    url: "https://zeta-tech-solutions.vercel.app/",
     image: "/images/zeta-tech-cover.jpe",
   },
   {
