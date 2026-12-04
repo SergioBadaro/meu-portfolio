@@ -420,7 +420,6 @@ const projects = [
     status: "SITE NO AR",
     url: "https://atelie-doce-afeto.netlify.app/",
     image: "/images/atelie-doce-afeto-cover.png",
-    containImage: true,
   },
   {
     name: "Clínica de Estética Dra. Clara Mendes",
@@ -464,7 +463,6 @@ const projects = [
     status: "SITE NO AR",
     url: "https://atelier-flor-e-petala.netlify.app/",
     image: "/images/atelier-flor-e-petala-cover.png",
-    containImage: true,
   },
 ];
 
