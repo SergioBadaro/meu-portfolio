@@ -1,0 +1,767 @@
+.live-tech-section {
+  position: relative;
+}
+
+.live-tech-section .section-heading {
+  max-width: 800px;
+}
+
+.live-dashboard {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.live-card {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid rgba(81, 137, 213, 0.2);
+  border-radius: 12px;
+  background:
+    radial-gradient(ellipse at 100% 0, rgba(33, 100, 185, 0.1), transparent 44%),
+    linear-gradient(145deg, rgba(17, 27, 42, 0.96), rgba(10, 17, 28, 0.96));
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.025), 0 12px 35px rgba(0, 0, 0, 0.12);
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  animation: live-card-enter 0.45s both;
+}
+
+.live-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(67, 151, 247, 0.42);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.035), 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.live-card:nth-child(2) {
+  animation-delay: 0.06s;
+}
+
+.live-card:nth-child(3) {
+  animation-delay: 0.12s;
+}
+
+.live-card:nth-child(4) {
+  animation-delay: 0.18s;
+}
+
+.live-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.live-card-icon {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(69, 147, 245, 0.26);
+  border-radius: 10px;
+  color: #82caff;
+  background: linear-gradient(145deg, rgba(37, 99, 235, 0.19), rgba(34, 211, 238, 0.07));
+}
+
+.live-card-heading > div {
+  min-width: 0;
+}
+
+.live-card-kicker {
+  display: block;
+  margin-bottom: 4px;
+  color: #6ea9e9;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.live-card-heading h3 {
+  margin: 0;
+  color: #e4edf9;
+  font: 600 18px "Space Grotesk", sans-serif;
+}
+
+.github-profile-link {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin-left: auto;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 8px;
+  color: #8ea6c1;
+  background: rgba(255, 255, 255, 0.025);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.github-profile-link:hover {
+  border-color: rgba(79, 156, 245, 0.42);
+  color: #a9d8ff;
+}
+
+.github-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 20px 0 19px;
+}
+
+.github-stat {
+  padding: 13px 15px;
+  border: 1px solid rgba(148, 163, 184, 0.11);
+  border-radius: 8px;
+  background: rgba(4, 10, 18, 0.34);
+}
+
+.github-stat b,
+.github-stat span {
+  display: block;
+}
+
+.github-stat b {
+  color: #e8f3ff;
+  font: 600 24px/1.1 "Space Grotesk", sans-serif;
+}
+
+.github-stat span {
+  margin-top: 5px;
+  color: #8192a8;
+  font-size: 11px;
+}
+
+.github-repos-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 5px;
+  color: #9eafc4;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.github-repos-heading span:last-child {
+  color: #72839a;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.github-repo-list {
+  display: grid;
+}
+
+.github-repo {
+  min-width: 0;
+  padding: 13px 0 11px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.github-repo:last-child {
+  border-bottom: 0;
+}
+
+.github-repo-link {
+  display: block;
+  min-width: 0;
+}
+
+.github-repo-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #9fcfff;
+  font: 600 13px "Space Grotesk", sans-serif;
+}
+
+.github-repo-title svg {
+  flex: 0 0 auto;
+  color: #70849e;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.github-repo-link:hover .github-repo-title {
+  color: #c8e5ff;
+}
+
+.github-repo-link:hover .github-repo-title svg {
+  transform: translate(2px, -2px);
+  color: #a9d8ff;
+}
+
+.github-repo-description {
+  display: -webkit-box;
+  overflow: hidden;
+  margin-top: 5px;
+  color: #8292a7;
+  font-size: 11px;
+  line-height: 1.55;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.github-repo-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 9px;
+  color: #8797ac;
+  font-size: 10px;
+}
+
+.github-repo-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.github-repo-meta svg {
+  color: #7ca9d4;
+}
+
+.github-repo-meta time {
+  margin-left: auto;
+  color: #718198;
+}
+
+.github-empty {
+  margin: 12px 0 18px;
+  color: #8797ac;
+  font-size: 12px;
+}
+
+.live-refresh {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin-left: auto;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 8px;
+  color: #8ea6c1;
+  background: rgba(255, 255, 255, 0.025);
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.live-refresh:hover {
+  transform: rotate(25deg);
+  border-color: rgba(79, 156, 245, 0.42);
+  color: #a9d8ff;
+}
+
+.live-card-description {
+  color: #8797ad;
+  font-size: 13px;
+}
+
+.live-card-description {
+  margin: 15px 0 20px;
+  line-height: 1.6;
+}
+
+.live-card-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  min-height: 30px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(148, 163, 184, 0.11);
+  color: #8290a4;
+  font-size: 11px;
+}
+
+.live-status-ok,
+.live-status-wait,
+.live-status-error,
+.live-updated {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.live-status-ok {
+  color: #75dcb1;
+}
+
+.live-status-wait {
+  color: #a3b2c5;
+}
+
+.live-status-error {
+  color: #f0a08c;
+}
+
+.live-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #35d49a;
+  box-shadow: 0 0 9px rgba(53, 212, 154, 0.6);
+}
+
+.live-status-dot.is-loading {
+  background: #f2b95f;
+  box-shadow: 0 0 9px rgba(242, 185, 95, 0.45);
+  animation: live-radio-pulse 1.3s infinite;
+}
+
+.live-updated {
+  color: #77869a;
+  white-space: nowrap;
+}
+
+.live-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 105px;
+  color: #9cabc0;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.live-message-error,
+.live-message-info {
+  color: #e6b39e;
+}
+
+.live-message-info {
+  min-height: 68px;
+  margin-top: 17px;
+  padding: 12px;
+  border: 1px solid rgba(242, 185, 95, 0.15);
+  border-radius: 8px;
+  background: rgba(242, 185, 95, 0.045);
+  font-size: 12px;
+}
+
+.live-message-info svg,
+.live-message-error svg {
+  flex: 0 0 auto;
+}
+
+.live-spinner {
+  flex: 0 0 auto;
+  animation: live-spin 1s linear infinite;
+}
+
+.weather-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 17px;
+  padding: 0 11px;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 8px;
+  color: #7e9ab8;
+  background: rgba(4, 10, 18, 0.45);
+}
+
+.weather-search:focus-within {
+  border-color: rgba(76, 158, 247, 0.55);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.weather-search input {
+  flex: 1;
+  width: 0;
+  min-height: 40px;
+  border: 0;
+  outline: 0;
+  color: #dce8f8;
+  background: transparent;
+  font: 12px "DM Sans", sans-serif;
+}
+
+.weather-search input::placeholder {
+  color: #66778d;
+}
+
+.weather-search button {
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 5px;
+  color: #9bcaff;
+  background: rgba(59, 130, 246, 0.12);
+  font: 600 11px "DM Sans", sans-serif;
+  cursor: pointer;
+}
+
+.weather-search button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.weather-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 13px;
+  color: #9aa9bd;
+  font-size: 11px;
+}
+
+.weather-location svg {
+  flex: 0 0 auto;
+  color: #69b4ff;
+}
+
+.weather-search-error {
+  margin: 8px 0 0;
+  color: #f0a08c;
+  font-size: 11px;
+}
+
+.weather-current {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0 16px;
+}
+
+.weather-condition-icon {
+  flex: 0 0 auto;
+  color: #75c9f8;
+  filter: drop-shadow(0 0 12px rgba(80, 190, 245, 0.18));
+}
+
+.weather-current strong {
+  color: #eff7ff;
+  font: 500 45px/1 "Space Grotesk", sans-serif;
+  letter-spacing: -0.06em;
+}
+
+.weather-current span {
+  color: #9db0c7;
+  font-size: 12px;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 17px;
+}
+
+.weather-details span {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  padding: 9px 8px;
+  border: 1px solid rgba(148, 163, 184, 0.1);
+  border-radius: 7px;
+  color: #8a9bb0;
+  font-size: 10px;
+}
+
+.weather-details svg {
+  color: #65bdec;
+}
+
+.weather-details b {
+  width: 100%;
+  padding-left: 20px;
+  color: #d9e6f4;
+  font-size: 11px;
+}
+
+.crypto-list {
+  display: grid;
+  margin-top: 17px;
+}
+
+.crypto-row {
+  display: grid;
+  grid-template-columns: minmax(92px, 1fr) minmax(62px, 0.8fr) minmax(100px, 1fr);
+  align-items: center;
+  gap: 8px;
+  min-height: 63px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.crypto-row:last-child {
+  border-bottom: 0;
+}
+
+.crypto-identity {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.crypto-symbol {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+  border: 1px solid rgba(242, 172, 75, 0.24);
+  border-radius: 50%;
+  color: #f4ba61;
+  background: rgba(242, 172, 75, 0.08);
+  font: 600 14px "Space Grotesk", sans-serif;
+}
+
+.crypto-eth {
+  border-color: rgba(137, 157, 255, 0.25);
+  color: #a5b6ff;
+  background: rgba(137, 157, 255, 0.08);
+}
+
+.crypto-sol {
+  border-color: rgba(74, 222, 182, 0.24);
+  color: #69dfbc;
+  background: rgba(74, 222, 182, 0.08);
+}
+
+.crypto-identity b,
+.crypto-identity small {
+  display: block;
+}
+
+.crypto-identity b {
+  overflow: hidden;
+  color: #dbe6f5;
+  font-size: 12px;
+  text-overflow: ellipsis;
+}
+
+.crypto-identity small {
+  margin-top: 3px;
+  color: #718198;
+  font-size: 10px;
+}
+
+.sparkline {
+  width: 100%;
+  height: 34px;
+  color: #ef8585;
+}
+
+.sparkline-up {
+  color: #42d4a0;
+}
+
+.sparkline-empty {
+  color: #6c7b90;
+  font-size: 9px;
+  text-align: center;
+}
+
+.crypto-quote {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.crypto-quote > b {
+  color: #e0eaf7;
+  font-size: 12px;
+}
+
+.crypto-quote > span,
+.exchange-quote > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.market-up {
+  color: #60d9a8;
+}
+
+.market-down {
+  color: #f08e8e;
+}
+
+.crypto-card > .live-card-description {
+  margin: 11px 0 12px;
+  font-size: 11px;
+}
+
+.exchange-quote {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 10px;
+  margin: 30px 0 24px;
+}
+
+.exchange-quote > div > span {
+  display: block;
+  margin-bottom: 6px;
+  color: #8595aa;
+  font-size: 12px;
+}
+
+.exchange-quote strong {
+  display: block;
+  color: #eaf4ff;
+  font: 600 36px/1.1 "Space Grotesk", sans-serif;
+  letter-spacing: -0.045em;
+}
+
+.exchange-quote > span {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  padding-bottom: 3px;
+}
+
+.exchange-quote small {
+  color: #79889e;
+  font-size: 9px;
+  font-weight: 400;
+}
+
+.converter {
+  padding: 13px;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 9px;
+  background: rgba(4, 10, 18, 0.42);
+}
+
+.converter > label {
+  display: block;
+  margin-bottom: 10px;
+  color: #9cafc5;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.converter-fields {
+  display: grid;
+  grid-template-columns: minmax(50px, 1fr) auto 34px auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.converter-fields input {
+  min-width: 0;
+  height: 36px;
+  padding: 0 9px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 6px;
+  outline: 0;
+  color: #e1edf9;
+  background: rgba(255, 255, 255, 0.025);
+  font: 12px "DM Sans", sans-serif;
+}
+
+.converter-fields input:focus {
+  border-color: rgba(76, 158, 247, 0.6);
+}
+
+.converter-fields > span {
+  color: #9cabc0;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.converter-fields button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(59, 130, 246, 0.23);
+  border-radius: 7px;
+  color: #86c3ff;
+  background: rgba(59, 130, 246, 0.08);
+  cursor: pointer;
+}
+
+.converter output {
+  display: block;
+  min-height: 19px;
+  margin-top: 11px;
+  color: #a9d7ff;
+  font: 600 15px "Space Grotesk", sans-serif;
+}
+
+.exchange-time {
+  margin: 13px 0 15px;
+  color: #7f8ea3;
+  font-size: 10px;
+}
+
+.live-disclaimer {
+  margin: 15px 0 0;
+  color: #76869b;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.live-refresh:focus-visible,
+.weather-search button:focus-visible,
+.converter button:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+@keyframes live-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes live-radio-pulse {
+  50% { opacity: 0.55; }
+}
+
+@keyframes live-card-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 620px) {
+  .live-dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .live-card {
+    padding: 18px;
+  }
+
+  .weather-details {
+    gap: 5px;
+  }
+
+  .weather-details span {
+    padding: 8px 6px;
+    font-size: 9px;
+  }
+
+  .crypto-row {
+    grid-template-columns: minmax(88px, 1fr) minmax(45px, 0.65fr) minmax(95px, 1fr);
+    gap: 6px;
+  }
+
+  .crypto-quote > b {
+    font-size: 11px;
+  }
+
+  .live-card-status {
+    align-items: flex-start;
+    font-size: 10px;
+  }
+
+  .live-updated {
+    white-space: normal;
+    text-align: right;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-card,
+  .live-status-dot.is-loading,
+  .live-spinner {
+    animation: none;
+  }
+}

@@ -8,6 +8,8 @@ Portfólio profissional para apresentar serviços de desenvolvimento web, projet
 - Navegação por seções com menu adaptado para telas menores.
 - Apresentação pessoal, serviços, etapas de trabalho e projetos.
 - Lista de tecnologias principais e integrações possíveis.
+- Seção LIVE TECH com clima, cotações e conversão de moedas usando dados de APIs externas.
+- Atividade pública do GitHub com estatísticas do perfil e repositórios atualizados recentemente.
 - Perguntas frequentes expansíveis.
 - Formulário que monta uma mensagem personalizada e abre o WhatsApp para revisão e envio.
 - Atalho fixo para contato pelo WhatsApp.
@@ -77,6 +79,8 @@ sergio-portfolio/
 ├── package.json           # Dependências e comandos npm
 ├── src/
 │   ├── App.jsx            # Seções, conteúdo, navegação e interação do formulário
+│   ├── LiveTech.jsx       # Clima, cotações, conversão e atividade do GitHub
+│   ├── live-tech.css      # Estilos responsivos do dashboard LIVE TECH
 │   ├── enhancements.css   # Estilos responsivos e componentes adicionais
 │   ├── index.css          # Estilos base e identidade visual
 │   └── main.jsx           # Inicialização do React
@@ -89,6 +93,10 @@ sergio-portfolio/
 ```
 
 ## Personalização antes de publicar
+
+### Dados do GitHub
+
+A seção LIVE TECH consulta endpoints públicos do GitHub para exibir o total de repositórios públicos, seguidores e os três repositórios atualizados mais recentemente. Não é necessário configurar token; o painel atualiza a cada 15 minutos. O usuário do perfil pode ser alterado pela constante `githubUsername` em `src/LiveTech.jsx`.
 
 1. **WhatsApp:** em `src/App.jsx`, atualize `whatsappNumber` com o número correto, incluindo código do país e DDD, apenas com dígitos. Exemplo: `5511999999999`.
 2. **Redes sociais:** atualize os links do GitHub e LinkedIn no componente `Footer`, em `src/App.jsx`.
@@ -107,5 +115,6 @@ Se publicar em um caminho diferente da raiz do domínio, confira a configuraçã
 ## Observações
 
 - As fontes do Google Fonts são carregadas externamente; a disponibilidade das fontes depende de conexão com a internet.
+- A seção LIVE TECH depende de Open-Meteo, CoinGecko, AwesomeAPI e GitHub; disponibilidade, limites e frequência de atualização são determinados por cada serviço. A cotação CoinGecko atualiza a cada 2 minutos, o clima a cada 10 minutos, o câmbio a cada 5 minutos e os dados do GitHub a cada 15 minutos.
 - O formulário apenas abre uma mensagem pré-preenchida no WhatsApp. Não há backend, envio automático, armazenamento de contatos ou envio de e-mail implementado.
 - Não há integração de pagamento ou validação de transações no site.

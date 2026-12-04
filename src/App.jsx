@@ -21,6 +21,7 @@ import {
   Terminal,
   Layers3,
 } from "lucide-react";
+import LiveTech from "./LiveTech.jsx";
 
 const whatsappNumber = "5511970447821";
 const createWhatsappLink = (message) =>
@@ -37,6 +38,7 @@ function Navbar() {
     ["Serviços", "#servicos"],
     ["Processo", "#processo"],
     ["Projetos", "#projetos"],
+    ["LIVE TECH", "#live-tech"],
     ["Dúvidas", "#duvidas"],
     ["Contato", "#contato"],
   ];
@@ -847,6 +849,7 @@ export default function App() {
         <Services />
         <Process />
         <Projects />
+        <LiveTech />
         <Skills />
         <FAQ />
         <Contact />
